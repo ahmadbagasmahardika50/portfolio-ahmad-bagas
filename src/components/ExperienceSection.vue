@@ -28,7 +28,7 @@ const filtered = computed(() =>
     <div class="container">
       <div class="section-head section-head-row">
         <div>
-          <span class="section-index">02 / Pengalaman</span>
+          <span class="section-index">03 / Pengalaman</span>
           <h2 class="section-title">Kerja Lapangan &amp; Kepemimpinan</h2>
           <p class="section-desc">
             Kombinasi pengalaman teknis/kepanitiaan IT dan operasional harian untuk menonjolkan

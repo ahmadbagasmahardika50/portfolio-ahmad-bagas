@@ -46,8 +46,126 @@ export const PROFILE = {
   phoneHref: 'tel:+6281216122626',
   location: 'Ponorogo & Surakarta, ID',
   linkedin: 'https://www.linkedin.com/in/ahmad-bagas-mahardika-010b19357/',
+  github: 'https://github.com/ahmadbagasmahardika50',
   cvUrl: '/assets/cv-ahmad-bagas-mahardika.pdf',
 };
+
+export const GITHUB_PROJECTS = [
+  {
+    id: 'kidocode-ai-umum',
+    name: 'KidoCode AI',
+    repoName: 'kidocode-ai-umum',
+    type: 'live',
+    badge: 'Live · Vercel',
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Gemini API'],
+    summary:
+      'Platform belajar logika coding untuk anak SD dengan kuis 10 soal, 6 misi robot kucing berbasis blok, progres akun & lencana, serta asisten AI KidoBot (dibuat untuk M-ONE Telkomsel Coding Competition, Kategori Umum).',
+    demoUrl: 'https://kidocode-ai-umum.vercel.app',
+    demoLabel: 'Buka Web',
+    repoUrl: 'https://github.com/ahmadbagasmahardika50/kidocode-ai-umum',
+    updated: 'Okt 2026',
+  },
+  {
+    id: 'skd-event-sv-fullstack',
+    name: 'SKD SV Event Fullstack',
+    repoName: 'skd-event-sv-fullstack',
+    type: 'live',
+    badge: 'Live · Vercel',
+    stack: ['Vue 3', 'Vite', 'Laravel 13 API', 'SQLite'],
+    summary:
+      'Portal event dan ticketing Sekolah Vokasi UNS fullstack (frontend Vue 3 + backend Laravel 13 Sanctum REST API) mencakup akun, sesi, pendaftaran tiket, presensi, dan panel admin.',
+    demoUrl: 'https://skd-event-sv-fullstack.vercel.app',
+    demoLabel: 'Buka Web',
+    repoUrl: 'https://github.com/ahmadbagasmahardika50/skd-event-sv-fullstack',
+    updated: 'Des 2026',
+  },
+  {
+    id: 'sv-event-fullstack',
+    name: 'SV Event Fullstack',
+    repoName: 'sv-event-fullstack',
+    type: 'live',
+    badge: 'Live · Vercel',
+    stack: ['Vue 3', 'Bootstrap 5', 'Laravel API', 'Sanctum'],
+    summary:
+      'Versi terpadu aplikasi manajemen event kampus SV UNS dengan autentikasi API, manajemen peserta/panitia, serta skrip runner dev terintegrasi.',
+    demoUrl: 'https://sv-event-fullstack.vercel.app',
+    demoLabel: 'Buka Web',
+    repoUrl: 'https://github.com/ahmadbagasmahardika50/sv-event-fullstack',
+    updated: 'Des 2026',
+  },
+  {
+    id: 'iot-ruang-hemat-energi',
+    name: 'IoT Ruang Kelas Hemat Energi',
+    repoName: 'iot-ruang-hemat-energi',
+    type: 'iot-python',
+    badge: 'Simulasi · Wokwi',
+    stack: ['ESP32', 'C++', 'MQTT', 'Node-RED'],
+    summary:
+      'Prototipe monitoring dan otomasi hemat energi Ruang C202 memakai sensor PIR, LDR, DHT22, kontrol lampu PWM adaptif, histeresis AC, broker MQTT HiveMQ, serta dashboard Node-RED.',
+    demoUrl: 'https://wokwi.com/projects/481026545747456001',
+    demoLabel: 'Buka Simulasi',
+    repoUrl: 'https://github.com/ahmadbagasmahardika50/iot-ruang-hemat-energi',
+    updated: 'Nov 2026',
+  },
+  {
+    id: 'ocr-ktp-excel-bagas',
+    name: 'Scan KTP → Excel (Web App)',
+    repoName: 'OCR-KTP-EXCEL-BAGAS',
+    type: 'live',
+    badge: 'Live · GitHub Pages',
+    stack: ['HTML', 'Client-side OCR', 'Excel Export'],
+    summary:
+      'Aplikasi web pemindai foto KTP Indonesia ke file Excel yang berjalan langsung di browser tanpa unggah data ke server, menjaga privasi dokumen sensitif.',
+    demoUrl: 'https://ahmadbagasmahardika50.github.io/OCR-KTP-EXCEL-BAGAS/',
+    demoLabel: 'Buka Web',
+    repoUrl: 'https://github.com/ahmadbagasmahardika50/OCR-KTP-EXCEL-BAGAS',
+    updated: 'Agt 2026',
+  },
+  {
+    id: 'karya-aksesibilitas',
+    name: 'KARYA — Ruang Aksesibilitas',
+    repoName: 'KARYA-KESEMPATAN-AKSI-RUANG-YANG-AKSEBILITAS-',
+    type: 'live',
+    badge: 'Live · GitHub Pages',
+    stack: ['HTML', 'Web Accessibility', 'Inclusive UI'],
+    summary:
+      'Platform web yang mempromosikan inklusivitas, kesempatan kerja, dan aksesibilitas ruang digital bagi penyandang disabilitas.',
+    demoUrl:
+      'https://ahmadbagasmahardika50.github.io/KARYA-KESEMPATAN-AKSI-RUANG-YANG-AKSEBILITAS-/',
+    demoLabel: 'Buka Web',
+    repoUrl:
+      'https://github.com/ahmadbagasmahardika50/KARYA-KESEMPATAN-AKSI-RUANG-YANG-AKSEBILITAS-',
+    updated: 'Jun 2026',
+  },
+  {
+    id: 'python-ocr-scan-ktp',
+    name: 'Python OCR Scan KTP',
+    repoName: 'PYTHON-OCR-SCAN-KTP',
+    type: 'iot-python',
+    badge: 'Repository · Python',
+    stack: ['Python', 'OCR', 'Automation'],
+    summary:
+      'Skrip Python untuk mengekstrak data teks dari gambar KTP Indonesia secara otomatis guna mempercepat input dan verifikasi data operasional.',
+    demoUrl: '',
+    demoLabel: '',
+    repoUrl: 'https://github.com/ahmadbagasmahardika50/PYTHON-OCR-SCAN-KTP',
+    updated: 'Agt 2026',
+  },
+  {
+    id: 'sv-event-uns',
+    name: 'SV Event UNS Frontend',
+    repoName: 'sv-event-uns',
+    type: 'iot-python',
+    badge: 'Repository · Vue 3',
+    stack: ['Vue 3', 'Bootstrap 5', 'Frontend'],
+    summary:
+      'Frontend portal event dan ticketing Sekolah Vokasi UNS sebelum integrasi backend Laravel.',
+    demoUrl: '',
+    demoLabel: '',
+    repoUrl: 'https://github.com/ahmadbagasmahardika50/sv-event-uns',
+    updated: 'Des 2026',
+  },
+];
 
 export const PROJECTS = [
   {
@@ -84,16 +202,20 @@ export const PROJECTS = [
     id: 'mone-2026',
     category: 'Software Engineering',
     year: '2026',
-    title: 'M-ONE Telkomsel Coding Competition 2026',
+    title: 'M-ONE Telkomsel Coding Competition 2026 (KidoCode AI)',
     summary:
-      'Kompetisi pemrograman kategori umum yang diselenggarakan oleh M-ONE Solution bersama Telkomsel.',
+      'Kompetisi pemrograman kategori umum (M-ONE Solution & Telkomsel) dengan karya KidoCode AI — platform belajar logika coding untuk anak SD berbasis Next.js & Gemini API.',
     problem:
-      'Menyelesaikan tantangan pemrograman dan implementasi solusi teknis secara efektif dalam batas waktu kompetisi.',
+      'Menyelesaikan tantangan pemrograman dan menghadirkan media belajar coding yang ramah anak dalam batas waktu kompetisi.',
     solution:
-      'Mengikuti seluruh tahapan kompetisi pemrograman kategori umum (12 Desember 2026) untuk mengasah logika algoritma, struktur kode, dan problem solving.',
-    tags: ['Coding', 'Problem Solving', 'General Category'],
+      'Membangun KidoCode AI (kuis 10 soal, 6 misi robot kucing, lencana progres, dan asisten AI KidoBot) yang di-deploy live di Vercel.',
+    tags: ['Next.js', 'TypeScript', 'Gemini API', 'Vercel'],
     image: '/assets/gallery-mone-2026.webp',
     alt: 'Sertifikat Peserta M-ONE Telkomsel Coding Competition 2026',
+    link: {
+      label: 'Buka KidoCode AI (Live)',
+      url: 'https://kidocode-ai-umum.vercel.app',
+    },
   },
   {
     id: 'pertamina-map',

@@ -50,7 +50,7 @@ const filtered = computed(() => {
   <section class="section" id="certifications">
     <div class="container">
       <div class="section-head">
-        <span class="section-index">03 / Brankas Kredensial</span>
+        <span class="section-index">04 / Brankas Kredensial</span>
         <h2 class="section-title">4 Sertifikat Unggulan &amp; Arsip Lengkap (25)</h2>
         <p class="section-desc">
           Empat kredensial industri utama disorot di atas. Seluruh 25 sertifikat lainnya disusun

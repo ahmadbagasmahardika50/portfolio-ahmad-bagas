@@ -1,12 +1,13 @@
 <script setup>
+import { Copy, FileText, Github, LayoutGrid, Linkedin } from 'lucide-vue-next';
 import { ref } from 'vue';
-import { FileText, LayoutGrid, Linkedin, Copy } from 'lucide-vue-next';
-import { PROFILE, EDUCATION, SKILL_CLUSTERS } from './data/profile.js';
-import GallerySection from './components/GallerySection.vue';
-import ExperienceSection from './components/ExperienceSection.vue';
 import CertificationsSection from './components/CertificationsSection.vue';
 import ContactSection from './components/ContactSection.vue';
 import CvModal from './components/CvModal.vue';
+import ExperienceSection from './components/ExperienceSection.vue';
+import GallerySection from './components/GallerySection.vue';
+import GitHubProjectsSection from './components/GitHubProjectsSection.vue';
+import { EDUCATION, PROFILE, SKILL_CLUSTERS } from './data/profile.js';
 
 const cvOpen = ref(false);
 const toastMessage = ref('');
@@ -41,7 +42,8 @@ const copyText = async (text, label) => {
       </a>
 
       <nav class="nav-links" aria-label="Navigasi utama">
-        <a href="#gallery">Proyek</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#github-projects">GitHub &amp; Web</a>
         <a href="#experience">Pengalaman</a>
         <a href="#certifications">Sertifikat (25)</a>
         <a href="#skills">Keahlian</a>
@@ -72,6 +74,10 @@ const copyText = async (text, label) => {
             <a :href="PROFILE.linkedin" target="_blank" rel="noopener noreferrer" class="btn">
               <Linkedin :size="15" aria-hidden="true" />
               <span>LinkedIn</span>
+            </a>
+            <a :href="PROFILE.github" target="_blank" rel="noopener noreferrer" class="btn">
+              <Github :size="15" aria-hidden="true" />
+              <span>GitHub</span>
             </a>
             <button type="button" class="btn" @click="copyText(PROFILE.email, 'Email')">
               <Copy :size="15" aria-hidden="true" />
@@ -118,13 +124,14 @@ const copyText = async (text, label) => {
     </section>
 
     <GallerySection @notify="notify" />
+    <GitHubProjectsSection />
     <ExperienceSection />
     <CertificationsSection />
 
     <section class="section" id="skills">
       <div class="container">
         <div class="section-head">
-          <span class="section-index">04 / Pendidikan &amp; Keahlian</span>
+          <span class="section-index">05 / Pendidikan &amp; Keahlian</span>
           <h2 class="section-title">Fondasi Akademik &amp; 16 Keahlian Utama</h2>
         </div>
 
