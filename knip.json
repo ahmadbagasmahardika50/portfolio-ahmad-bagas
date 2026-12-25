@@ -1,0 +1,5 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "entry": ["api/contact.js"],
+  "project": ["src/**/*.{js,vue}", "api/**/*.js"]
+}

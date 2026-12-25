@@ -1,0 +1,13 @@
+title = "Gitleaks config for Ahmad Bagas Mahardika Portfolio"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allow public portfolio assets, documentation, and placeholder env examples"
+paths = [
+  '''assets/.*''',
+  '''\.env\.example$''',
+  '''DESIGN\.md$''',
+  '''README\.md$'''
+]
