@@ -255,8 +255,5 @@
       ]
     }
   ],
-  "links": [
-    ["Portfolio", "portofolio-ahmad-bagas-mahardika.vercel.app"],
-    ["Source code", "github.com/ahmadbagasmahardika50/portfolio-ahmad-bagas"]
-  ]
+  "links": [["Portfolio", "portofolio-ahmad-bagas-mahardika.vercel.app"]]
 }
