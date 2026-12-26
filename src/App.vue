@@ -1,13 +1,13 @@
 <script setup>
-import { Copy, FileText, Github, LayoutGrid, Linkedin } from 'lucide-vue-next';
 import { ref } from 'vue';
+import { FileText, LayoutGrid, Linkedin, Copy, Github } from 'lucide-vue-next';
+import { PROFILE, EDUCATION, SKILL_CLUSTERS } from './data/profile.js';
+import GallerySection from './components/GallerySection.vue';
+import ExperienceSection from './components/ExperienceSection.vue';
 import CertificationsSection from './components/CertificationsSection.vue';
 import ContactSection from './components/ContactSection.vue';
-import CvModal from './components/CvModal.vue';
-import ExperienceSection from './components/ExperienceSection.vue';
-import GallerySection from './components/GallerySection.vue';
 import GitHubProjectsSection from './components/GitHubProjectsSection.vue';
-import { EDUCATION, PROFILE, SKILL_CLUSTERS } from './data/profile.js';
+import CvModal from './components/CvModal.vue';
 
 const cvOpen = ref(false);
 const toastMessage = ref('');
@@ -42,10 +42,10 @@ const copyText = async (text, label) => {
       </a>
 
       <nav class="nav-links" aria-label="Navigasi utama">
-        <a href="#gallery">Galeri</a>
-        <a href="#github-projects">GitHub &amp; Web</a>
+        <a href="#gallery">Kegiatan</a>
+        <a href="#github-projects">Proyek</a>
         <a href="#experience">Pengalaman</a>
-        <a href="#certifications">Sertifikat (25)</a>
+        <a href="#certifications">Sertifikat</a>
         <a href="#skills">Keahlian</a>
         <a href="#contact">Kontak</a>
       </nav>
@@ -62,14 +62,12 @@ const copyText = async (text, label) => {
     <section class="hero" id="top">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow">D3 Teknik Informatika · UNS · Open to Collaboration</span>
-          <h1>Ahmad Bagas<br />Mahardika</h1>
-          <p class="hero-headline">{{ PROFILE.headline }}</p>
-          <p class="hero-summary">{{ PROFILE.summary }}</p>
+          <h1>Ahmad Bagas Mahardika</h1>
+          <p class="hero-summary">Saya mahasiswa Teknik Informatika UNS asal Ponorogo. Saat ini saya sedang mendalami cloud, Linux, IoT, dan pengembangan web. Saya juga punya pengalaman kerja sebagai kasir dan barista, serta mengurus perlengkapan acara kampus.</p>
           <div class="hero-actions">
             <a href="#gallery" class="btn btn-dark">
               <LayoutGrid :size="15" aria-hidden="true" />
-              <span>Jelajahi Galeri Proyek</span>
+              <span>Lihat kegiatan saya</span>
             </a>
             <a :href="PROFILE.linkedin" target="_blank" rel="noopener noreferrer" class="btn">
               <Linkedin :size="15" aria-hidden="true" />
@@ -81,49 +79,35 @@ const copyText = async (text, label) => {
             </a>
             <button type="button" class="btn" @click="copyText(PROFILE.email, 'Email')">
               <Copy :size="15" aria-hidden="true" />
-              <span>Salin Email</span>
+              <span>Salin email</span>
             </button>
           </div>
         </div>
-
-        <aside class="meta-panel" aria-label="Ringkasan profil terverifikasi">
-          <div class="meta-row">
-            <span class="meta-label">Institusi</span>
-            <span class="meta-value">Universitas Sebelas Maret</span>
+        <figure class="portrait">
+          <div class="portrait-arch">
+            <img src="/assets/foto-bagas-potong.webp" alt="Foto Ahmad Bagas Mahardika" width="720" height="946" />
           </div>
-          <div class="meta-row">
-            <span class="meta-label">Lokasi</span>
-            <span class="meta-value">{{ PROFILE.location }}</span>
-          </div>
-          <div class="meta-row">
-            <span class="meta-label">Pengalaman</span>
-            <span class="meta-value">7 Peran (Kerja &amp; Organisasi)</span>
-          </div>
-          <div class="meta-row">
-            <span class="meta-label">Kredensial</span>
-            <span class="meta-value">25 Sertifikat Terverifikasi</span>
-          </div>
-          <div class="meta-row">
-            <span class="meta-label">Skor Bahasa</span>
-            <span class="meta-value mono">TOEIC 840 · TOEFL 543</span>
-          </div>
-          <div class="meta-badge-strip">
-            <img
-              src="/assets/badge-aws.webp"
-              alt="AWS Academy Graduate Cloud Foundations Badge"
-              width="44"
-              height="44"
-            />
-            <div>
-              <strong>AWS Academy Graduate — Cloud Foundations</strong>
-              Terverifikasi Credly · Red Hat RH124 · Oracle DB · Cisco IoT
-            </div>
-          </div>
-        </aside>
+          <figcaption>Ponorogo &rarr; Surakarta</figcaption>
+        </figure>
       </div>
+
+      <ul class="container shelf" aria-label="Beberapa sertifikat">
+        <li>
+          <img src="/assets/gallery-vr-eeg.webp" alt="Sertifikat partisipan penelitian VR EEG" />
+          <span>Partisipan riset VR &amp; EEG</span>
+        </li>
+        <li>
+          <img src="/assets/gallery-pkkmb-2026.webp" alt="Sertifikat koordinator perlengkapan PKKMB" />
+          <span>Koordinator perlengkapan PKKMB</span>
+        </li>
+        <li>
+          <img src="/assets/gallery-smart-it-fest.webp" alt="Sertifikat panitia Smart IT Festival" />
+          <span>Panitia Smart IT Festival</span>
+        </li>
+      </ul>
     </section>
 
-    <GallerySection @notify="notify" />
+    <GallerySection />
     <GitHubProjectsSection />
     <ExperienceSection />
     <CertificationsSection />
@@ -131,8 +115,7 @@ const copyText = async (text, label) => {
     <section class="section" id="skills">
       <div class="container">
         <div class="section-head">
-          <span class="section-index">05 / Pendidikan &amp; Keahlian</span>
-          <h2 class="section-title">Fondasi Akademik &amp; 16 Keahlian Utama</h2>
+          <h2 class="section-title">Pendidikan &amp; keahlian</h2>
         </div>
 
         <div class="edu-grid">
@@ -147,10 +130,7 @@ const copyText = async (text, label) => {
           <article v-for="cluster in SKILL_CLUSTERS" :key="cluster.title" class="skill-cluster">
             <h3 class="skill-cluster-title">
               <span>{{ cluster.title }}</span>
-              <span class="mono" style="font-size: 11px; color: var(--ink-muted)">
-                {{ cluster.items.length }}
-              </span>
-            </h3>
+              </h3>
             <ul class="skill-list">
               <li v-for="skill in cluster.items" :key="skill" class="skill-pill">{{ skill }}</li>
             </ul>
@@ -164,8 +144,8 @@ const copyText = async (text, label) => {
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 {{ PROFILE.name }} · D3 Teknik Informatika UNS</span>
-      <span class="mono">Vue 3 + CSS · Vercel-Ready · Anti-Slop Build</span>
+      <span>&copy; 2026 {{ PROFILE.name }}</span>
+      <span>Ponorogo &amp; Surakarta</span>
     </div>
   </footer>
 

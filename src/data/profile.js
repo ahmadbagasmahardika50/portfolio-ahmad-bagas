@@ -1,38 +1,3 @@
-const PERTAMINA_MAP_DIAGRAM = `data:image/svg+xml;utf8,${encodeURIComponent(
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
-      <rect width="800" height="500" fill="#F3F2EE"/>
-      <rect x="40" y="40" width="720" height="420" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
-      <rect x="40" y="40" width="720" height="52" rx="10" fill="#0F172A"/>
-      <rect x="40" y="76" width="720" height="16" fill="#0F172A"/>
-      <text x="72" y="73" font-family="monospace" font-size="16" font-weight="600" fill="#FFFFFF">OPERATIONAL WORKFLOW // PERTAMINA MAP (LPG 3 KG)</text>
-      <g font-family="system-ui, sans-serif">
-        <rect x="72" y="138" width="190" height="130" rx="8" fill="#FAF9F6" stroke="#0F766E" stroke-width="2"/>
-        <text x="90" y="170" font-family="monospace" font-size="12" fill="#0F766E" font-weight="700">STEP 01</text>
-        <text x="90" y="200" font-size="17" fill="#0F172A" font-weight="700">Verifikasi NIK</text>
-        <text x="90" y="226" font-size="13" fill="#475569">Validasi identitas</text>
-        <text x="90" y="246" font-size="13" fill="#475569">KTP pelanggan</text>
-        <line x1="262" y1="203" x2="305" y2="203" stroke="#0F766E" stroke-width="2"/>
-        <polygon points="305,197 317,203 305,209" fill="#0F766E"/>
-        <rect x="317" y="138" width="190" height="130" rx="8" fill="#FAF9F6" stroke="#0F766E" stroke-width="2"/>
-        <text x="335" y="170" font-family="monospace" font-size="12" fill="#0F766E" font-weight="700">STEP 02</text>
-        <text x="335" y="200" font-size="17" fill="#0F172A" font-weight="700">Input Transaksi</text>
-        <text x="335" y="226" font-size="13" fill="#475569">Pencatatan kuota</text>
-        <text x="335" y="246" font-size="13" fill="#475569">di Merchant Apps</text>
-        <line x1="507" y1="203" x2="550" y2="203" stroke="#0F766E" stroke-width="2"/>
-        <polygon points="550,197 562,203 550,209" fill="#0F766E"/>
-        <rect x="562" y="138" width="166" height="130" rx="8" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
-        <text x="580" y="170" font-family="monospace" font-size="12" fill="#0F766E" font-weight="700">STEP 03</text>
-        <text x="580" y="200" font-size="17" fill="#0F172A" font-weight="700">Audit Stok</text>
-        <text x="580" y="226" font-size="13" fill="#475569">Log harian &amp;</text>
-        <text x="580" y="246" font-size="13" fill="#475569">rekonsiliasi</text>
-      </g>
-      <rect x="72" y="312" width="656" height="106" rx="8" fill="#FAF9F6" stroke="#E2E0D8" stroke-width="1.5"/>
-      <text x="96" y="348" font-family="monospace" font-size="13" fill="#0F766E" font-weight="700">PANGKALAN LPG 3 KG BERSUBSIDI TRIMO SH · PONOROGO</text>
-      <text x="96" y="378" font-family="system-ui, sans-serif" font-size="15" fill="#334155">Periode aktif: Jul 2026 – Sekarang · Fokus pada akurasi data dan kepatuhan regulasi subsidi.</text>
-      <text x="96" y="401" font-family="monospace" font-size="12" fill="#64748B">Aktifkan "Mode Ganti Foto Lokal" untuk memasang foto dokumentasi asli.</text>
-    </svg>`,
-)}`;
-
 export const PROFILE = {
   name: 'Ahmad Bagas Mahardika',
   initials: 'AB',
@@ -47,7 +12,7 @@ export const PROFILE = {
   location: 'Ponorogo & Surakarta, ID',
   linkedin: 'https://www.linkedin.com/in/ahmad-bagas-mahardika-010b19357/',
   github: 'https://github.com/ahmadbagasmahardika50',
-  cvUrl: '/assets/cv-ahmad-bagas-mahardika.pdf',
+  cvUrl: '/assets/cv-ahmad-bagas-mahardika-profesional.pdf',
 };
 
 export const GITHUB_PROJECTS = [
@@ -73,7 +38,7 @@ export const GITHUB_PROJECTS = [
     badge: 'Live · Vercel',
     stack: ['Vue 3', 'Vite', 'Laravel 13 API', 'SQLite'],
     summary:
-      'Portal event dan ticketing Sekolah Vokasi UNS fullstack (frontend Vue 3 + backend Laravel 13 Sanctum REST API) mencakup akun, sesi, pendaftaran tiket, presensi, dan panel admin.',
+      'Proyek tim. Portal event dan ticketing Sekolah Vokasi UNS fullstack (frontend Vue 3 + backend Laravel 13 Sanctum REST API) mencakup akun, sesi, pendaftaran tiket, presensi, dan panel admin.',
     demoUrl: 'https://skd-event-sv-fullstack.vercel.app',
     demoLabel: 'Buka Web',
     repoUrl: 'https://github.com/ahmadbagasmahardika50/skd-event-sv-fullstack',
@@ -137,34 +102,6 @@ export const GITHUB_PROJECTS = [
       'https://github.com/ahmadbagasmahardika50/KARYA-KESEMPATAN-AKSI-RUANG-YANG-AKSEBILITAS-',
     updated: 'Jun 2026',
   },
-  {
-    id: 'python-ocr-scan-ktp',
-    name: 'Python OCR Scan KTP',
-    repoName: 'PYTHON-OCR-SCAN-KTP',
-    type: 'iot-python',
-    badge: 'Repository · Python',
-    stack: ['Python', 'OCR', 'Automation'],
-    summary:
-      'Skrip Python untuk mengekstrak data teks dari gambar KTP Indonesia secara otomatis guna mempercepat input dan verifikasi data operasional.',
-    demoUrl: '',
-    demoLabel: '',
-    repoUrl: 'https://github.com/ahmadbagasmahardika50/PYTHON-OCR-SCAN-KTP',
-    updated: 'Agt 2026',
-  },
-  {
-    id: 'sv-event-uns',
-    name: 'SV Event UNS Frontend',
-    repoName: 'sv-event-uns',
-    type: 'iot-python',
-    badge: 'Repository · Vue 3',
-    stack: ['Vue 3', 'Bootstrap 5', 'Frontend'],
-    summary:
-      'Frontend portal event dan ticketing Sekolah Vokasi UNS sebelum integrasi backend Laravel.',
-    demoUrl: '',
-    demoLabel: '',
-    repoUrl: 'https://github.com/ahmadbagasmahardika50/sv-event-uns',
-    updated: 'Des 2026',
-  },
 ];
 
 export const PROJECTS = [
@@ -202,54 +139,41 @@ export const PROJECTS = [
     id: 'mone-2026',
     category: 'Software Engineering',
     year: '2026',
-    title: 'M-ONE Telkomsel Coding Competition 2026 (KidoCode AI)',
+    title: 'M-ONE Telkomsel Coding Competition 2026',
     summary:
-      'Kompetisi pemrograman kategori umum (M-ONE Solution & Telkomsel) dengan karya KidoCode AI — platform belajar logika coding untuk anak SD berbasis Next.js & Gemini API.',
+      'Kompetisi pemrograman kategori umum yang diselenggarakan oleh M-ONE Solution bersama Telkomsel.',
     problem:
-      'Menyelesaikan tantangan pemrograman dan menghadirkan media belajar coding yang ramah anak dalam batas waktu kompetisi.',
+      'Menyelesaikan tantangan pemrograman dan implementasi solusi teknis secara efektif dalam batas waktu kompetisi.',
     solution:
-      'Membangun KidoCode AI (kuis 10 soal, 6 misi robot kucing, lencana progres, dan asisten AI KidoBot) yang di-deploy live di Vercel.',
-    tags: ['Next.js', 'TypeScript', 'Gemini API', 'Vercel'],
+      'Mengikuti seluruh tahapan kompetisi pemrograman kategori umum (12 Desember 2026) untuk mengasah logika algoritma, struktur kode, dan problem solving.',
+    tags: ['Coding', 'Problem Solving', 'General Category'],
     image: '/assets/gallery-mone-2026.webp',
     alt: 'Sertifikat Peserta M-ONE Telkomsel Coding Competition 2026',
-    link: {
-      label: 'Buka KidoCode AI (Live)',
-      url: 'https://kidocode-ai-umum.vercel.app',
-    },
   },
   {
-    id: 'pertamina-map',
-    category: 'Operasional & Data',
-    year: '2026',
-    title: 'Sistem Operasional MAP Pertamina LPG 3 Kg',
-    summary:
-      'Pengelolaan entri, validasi identitas (NIK/KTP), pencatatan transaksi harian, dan audit stok subsidi LPG 3 Kg.',
-    problem:
-      'Distribusi subsidi LPG 3 Kg menuntut pencatatan identitas penerima yang presisi dan rekonsiliasi stok harian tanpa selisih.',
+    id: 'personalia',
+    category: 'Organisasi',
+    year: '2025',
+    title: 'Staf Personalia, Jejak Juang Magangers E-Mailkomp',
+    summary: 'Bertugas di divisi Personalia (HR) pada program magang organisasi E-Mailkomp SV UNS.',
+    problem: 'Program magang organisasi butuh koordinasi anggota selama kegiatan berlangsung.',
     solution:
-      'Mengoperasikan aplikasi Merchant Apps (MAP) Pertamina secara disiplin, memvalidasi data konsumen di lapangan, serta menjaga arsip transaksi patuh regulasi.',
-    tags: ['Data Verification', 'Pertamina MAP', 'Audit Stok', 'Compliance'],
-    image: PERTAMINA_MAP_DIAGRAM,
-    alt: 'Diagram alur kerja operasional MAP Pertamina LPG 3 Kg',
+      'Mendukung koordinasi anggota dan operasional program pada 25 Oktober sampai 8 November 2025.',
+    tags: ['Personalia', 'E-Mailkomp'],
+    image: '/assets/sertifikat/19.webp',
+    alt: 'Sertifikat staf Personalia Jejak Juang Magangers 2025',
   },
   {
-    id: 'cloud-linux',
-    category: 'Cloud & SysAdmin',
-    year: '2025–2026',
-    title: 'Cloud, Linux & Database Lab (AWS, Red Hat, Oracle)',
-    summary:
-      'Rangkaian sertifikasi dan praktik terstruktur pada AWS Cloud Foundations, Red Hat RH124, Oracle Database Design, dan Cisco IoT.',
-    problem:
-      'Membangun fondasi infrastruktur TI modern membutuhkan pemahaman lintas lapisan: cloud, sistem operasi Linux, basis data relasional, dan jaringan/IoT.',
-    solution:
-      'Menyelesaikan 12 kredensial teknis termasuk 20 jam lab AWS Academy, 40 jam Red Hat System Administration I (RH124), Database Design Oracle, serta rangkaian Cisco NetAcad.',
-    tags: ['AWS Cloud', 'Red Hat RH124', 'Oracle DB', 'Cisco IoT'],
-    image: '/assets/gallery-aws-cloud.webp',
-    alt: 'Sertifikat AWS Academy Graduate Cloud Foundations Training Badge',
-    link: {
-      label: 'Verifikasi di Credly',
-      url: 'https://www.credly.com/go/OCRTq7nF',
-    },
+    id: 'vlcs',
+    category: 'Kepemimpinan',
+    year: '2025',
+    title: 'Vocazens Leadership Caderization School (VLCS) 2025',
+    summary: 'Mengikuti sekolah kaderisasi kepemimpinan yang diadakan BEM Sekolah Vokasi UNS.',
+    problem: 'Kegiatan kaderisasi kepemimpinan untuk mahasiswa Sekolah Vokasi.',
+    solution: 'Mengikuti VLCS 2025 dan menerima sertifikat pada Oktober 2025.',
+    tags: ['Leadership', 'BEM SV UNS'],
+    image: '/assets/sertifikat/21.webp',
+    alt: 'Sertifikat siswa VLCS 2025',
   },
   {
     id: 'smart-it-fest',
@@ -390,6 +314,7 @@ export const FEATURED_CERTS = [
 export const CERTIFICATIONS = [
   {
     id: 1,
+    image: '/assets/gallery-aws-cloud.webp',
     name: 'AWS Academy Graduate - Cloud Foundations - Training Badge',
     issuer: 'Amazon Web Services (AWS)',
     cat: 'cloud-it',
@@ -400,6 +325,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 2,
+    image: '/assets/cert-oracle-db.webp',
     name: 'Database Design – English (Award of Completion)',
     issuer: 'Oracle Academy (Oracle)',
     cat: 'cloud-it',
@@ -410,6 +336,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 3,
+    image: '/assets/gallery-redhat-rh124.webp',
     name: 'Red Hat System Administration I (RH124 - RHA) - Ver. 9.3',
     issuer: 'Red Hat',
     cat: 'cloud-it',
@@ -420,6 +347,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 4,
+    image: '/assets/cert-cisco-iiot.webp',
     name: 'Industrial IoT and Control Systems in Energy',
     issuer: 'Cisco Networking Academy',
     cat: 'cloud-it',
@@ -430,6 +358,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 5,
+    image: '/assets/sertifikat/5.webp',
     name: 'Industrial IoT and Control Systems in Manufacturing',
     issuer: 'Cisco Networking Academy',
     cat: 'cloud-it',
@@ -440,6 +369,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 6,
+    image: '/assets/sertifikat/6.webp',
     name: 'Introduction to IoT and Digital Transformation',
     issuer: 'Cisco Networking Academy',
     cat: 'cloud-it',
@@ -450,6 +380,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 7,
+    image: '/assets/sertifikat/7.webp',
     name: 'IT Essentials',
     issuer: 'Cisco Networking Academy',
     cat: 'cloud-it',
@@ -460,6 +391,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 8,
+    image: '/assets/sertifikat/8.webp',
     name: 'Python Essentials 1',
     issuer: 'Cisco Networking Academy',
     cat: 'cloud-it',
@@ -470,6 +402,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 9,
+    image: '/assets/sertifikat/9.webp',
     name: 'Computer Hardware Basics',
     issuer: 'Cisco Networking Academy',
     cat: 'cloud-it',
@@ -480,6 +413,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 10,
+    image: '/assets/sertifikat/10.webp',
     name: 'Operating Systems Basics',
     issuer: 'Cisco Networking Academy',
     cat: 'cloud-it',
@@ -490,6 +424,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 11,
+    image: '/assets/sertifikat/11.webp',
     name: 'Digital Awareness',
     issuer: 'Cisco Networking Academy',
     cat: 'cloud-it',
@@ -500,6 +435,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 12,
+    image: '/assets/sertifikat/12.webp',
     name: 'Using Computer and Mobile Devices',
     issuer: 'Cisco Networking Academy',
     cat: 'cloud-it',
@@ -510,6 +446,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 13,
+    image: '/assets/gallery-dac-2026.webp',
     name: 'Dashboard Analytics Competition 2026 – Participant',
     issuer: 'Telkom University Purwokerto (HMSD & Pojok Statistik)',
     cat: 'competition',
@@ -520,6 +457,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 14,
+    image: '/assets/gallery-mone-2026.webp',
     name: 'M-ONE Telkomsel Coding Competition 2026 – Participant (General Category)',
     issuer: 'M-ONE Solution & Telkomsel',
     cat: 'competition',
@@ -530,6 +468,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 15,
+    image: '/assets/sertifikat/15.webp',
     name: 'Webinar: The Great Tech Reset (Participant)',
     issuer: 'Universitas Sebelas Maret (UNS Kampus Kab. Madiun)',
     cat: 'org-seminar',
@@ -540,6 +479,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 16,
+    image: '/assets/gallery-smart-it-fest.webp',
     name: 'Smart IT Festival 2026 – Committee Member',
     issuer: 'Entitas Mahasiswa D3 Teknik Informatika SV UNS',
     cat: 'org-seminar',
@@ -550,6 +490,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 17,
+    image: '/assets/gallery-pkkmb-2026.webp',
     name: 'PKKMB D4 TI & AI UNS 2026 – Equipment Coordinator',
     issuer: 'E-Mailkomp SV UNS',
     cat: 'org-seminar',
@@ -560,6 +501,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 18,
+    image: '/assets/gallery-vr-eeg.webp',
     name: 'Multi-User VR Classroom Comfort Research (EEG & Deep Learning) – Participant',
     issuer: 'Laboratorium TEFA, Sekolah Vokasi UNS',
     cat: 'competition',
@@ -570,6 +512,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 19,
+    image: '/assets/sertifikat/19.webp',
     name: 'Jejak Juang Magangers E-Mailkomp 2025 – Staff, HR (Personalia) Division',
     issuer: 'E-Mailkomp SV UNS',
     cat: 'org-seminar',
@@ -580,6 +523,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 20,
+    image: '/assets/sertifikat/20.webp',
     name: 'National Seminar with NVIDIA (Participant)',
     issuer: 'D3 Teknik Informatika, Sekolah Vokasi UNS',
     cat: 'org-seminar',
@@ -590,6 +534,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 21,
+    image: '/assets/sertifikat/21.webp',
     name: 'Vocazens Leadership Caderization School (VLCS) 2025',
     issuer: 'BEM Sekolah Vokasi UNS',
     cat: 'org-seminar',
@@ -600,7 +545,8 @@ export const CERTIFICATIONS = [
   },
   {
     id: 22,
-    name: 'National TOEIC Olympic 2025 (Score: 840 – Finalist)',
+    image: '/assets/sertifikat/22.webp',
+    name: 'National TOEIC Olympic 2025 (Finalist)',
     issuer: 'The Olympus Champion Bali',
     cat: 'language',
     catLabel: 'Bahasa & Prestasi',
@@ -610,7 +556,8 @@ export const CERTIFICATIONS = [
   },
   {
     id: 23,
-    name: 'National TOEFL Olympic 2025 (Score: 543 – Nominee)',
+    image: '/assets/sertifikat/23.webp',
+    name: 'National TOEFL Olympic 2025 (Nominee)',
     issuer: 'The Olympus Champion Bali',
     cat: 'language',
     catLabel: 'Bahasa & Prestasi',
@@ -620,6 +567,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 24,
+    image: '/assets/sertifikat/24.webp',
     name: 'East Java High School Scouting Training (Penegak Level) 2024',
     issuer: 'Dinas Pendidikan Provinsi Jawa Timur',
     cat: 'language',
@@ -630,6 +578,7 @@ export const CERTIFICATIONS = [
   },
   {
     id: 25,
+    image: '/assets/sertifikat/25.webp',
     name: 'Festival Nasional Reog Ponorogo XXVII (Participant – Penari Warok)',
     issuer: 'Kementerian Pariwisata dan Ekonomi Kreatif',
     cat: 'language',

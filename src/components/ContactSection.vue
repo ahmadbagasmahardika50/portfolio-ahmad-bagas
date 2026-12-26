@@ -1,6 +1,6 @@
 <script setup>
 import { reactive, ref } from 'vue';
-import { Send } from 'lucide-vue-next';
+import { Send, Github } from 'lucide-vue-next';
 import { PROFILE } from '../data/profile.js';
 
 const emit = defineEmits(['copy']);
@@ -62,16 +62,23 @@ const submitForm = async () => {
   <section class="section" id="contact">
     <div class="container">
       <div class="section-head">
-        <span class="section-index">06 / Kontak</span>
-        <h2 class="section-title">Hubungi &amp; Kolaborasi</h2>
-        <p class="section-desc">
-          Terbuka untuk peluang magang, proyek pengembangan web/IoT, kolaborasi riset, maupun
-          diskusi teknis.
-        </p>
+        <h2 class="section-title">Kontak</h2>
+        <p class="section-desc">Terbuka untuk magang dan kerja bareng proyek web atau IoT.</p>
       </div>
 
       <div class="contact-grid">
         <div class="contact-card">
+          <div class="contact-channel">
+            <div>
+              <span class="channel-label">GitHub</span>
+              <a :href="PROFILE.github" target="_blank" rel="noopener noreferrer" class="channel-value">
+                github.com/ahmadbagasmahardika50
+              </a>
+            </div>
+            <a :href="PROFILE.github" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              Buka
+            </a>
+          </div>
           <div class="contact-channel">
             <div>
               <span class="channel-label">Email Pribadi</span>
@@ -98,17 +105,6 @@ const submitForm = async () => {
               </a>
             </div>
             <a :href="PROFILE.linkedin" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-              Buka
-            </a>
-          </div>
-          <div class="contact-channel">
-            <div>
-              <span class="channel-label">GitHub</span>
-              <a :href="PROFILE.github" target="_blank" rel="noopener noreferrer" class="channel-value">
-                github.com/ahmadbagasmahardika50
-              </a>
-            </div>
-            <a :href="PROFILE.github" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
               Buka
             </a>
           </div>

@@ -9,12 +9,12 @@ const tabs = [
   { key: 'all', label: 'Semua', count: GITHUB_PROJECTS.length },
   {
     key: 'live',
-    label: 'Live Web (Vercel & Pages)',
+    label: 'Bisa dibuka online',
     count: GITHUB_PROJECTS.filter((p) => p.type === 'live').length,
   },
   {
     key: 'iot-python',
-    label: 'IoT, Python & Repo',
+    label: 'IoT & simulasi',
     count: GITHUB_PROJECTS.filter((p) => p.type === 'iot-python').length,
   },
 ];
@@ -29,12 +29,8 @@ const filtered = computed(() =>
     <div class="container">
       <div class="section-head section-head-row">
         <div>
-          <span class="section-index">02 / GitHub &amp; Live Deployment</span>
-          <h2 class="section-title">Proyek Web Live (Vercel &amp; Pages) &amp; Repo</h2>
-          <p class="section-desc">
-            Daftar proyek publik dari GitHub yang bisa langsung dibuka versi live-nya maupun kode
-            sumbernya.
-          </p>
+          <h2 class="section-title">Yang sudah saya bangun</h2>
+          <p class="section-desc">Buka webnya langsung, atau lihat kodenya di GitHub.</p>
         </div>
         <a
           :href="PROFILE.github"
@@ -67,7 +63,7 @@ const filtered = computed(() =>
             <span class="repo-badge" :class="{ 'is-live': Boolean(project.demoUrl) }">
               {{ project.badge }}
             </span>
-            <span class="mono repo-updated">{{ project.updated }}</span>
+            <span class="repo-updated">{{ project.updated }}</span>
           </div>
 
           <h3 class="repo-title">

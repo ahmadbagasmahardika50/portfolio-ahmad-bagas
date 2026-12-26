@@ -50,12 +50,8 @@ const filtered = computed(() => {
   <section class="section" id="certifications">
     <div class="container">
       <div class="section-head">
-        <span class="section-index">04 / Brankas Kredensial</span>
-        <h2 class="section-title">4 Sertifikat Unggulan &amp; Arsip Lengkap (25)</h2>
-        <p class="section-desc">
-          Empat kredensial industri utama disorot di atas. Seluruh 25 sertifikat lainnya disusun
-          dalam daftar ringkas yang bisa dicari dan difilter berdasarkan kategori.
-        </p>
+        <h2 class="section-title">Sertifikat</h2>
+        <p class="section-desc">Yang utama ada di atas. Sisanya bisa dicari di daftar.</p>
       </div>
 
       <div class="featured-certs">
@@ -114,47 +110,37 @@ const filtered = computed(() => {
         </div>
       </div>
 
-      <div class="vault-table-wrap">
-        <table class="vault-table">
-          <thead>
-            <tr>
-              <th scope="col">#</th>
-              <th scope="col">Sertifikat &amp; Penerbit</th>
-              <th scope="col">Kategori</th>
-              <th scope="col">Terbit</th>
-              <th scope="col">Credential ID / Verifikasi</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr v-for="cert in filtered" :key="cert.id">
-              <td class="mono" style="color: var(--ink-muted); width: 42px">
-                {{ String(cert.id).padStart(2, '0') }}
-              </td>
-              <td>
-                <span class="cert-row-title">{{ cert.name }}</span>
-                <span>{{ cert.issuer }}</span>
-              </td>
-              <td><span class="cert-row-cat">{{ cert.catLabel }}</span></td>
-              <td class="mono" style="white-space: nowrap; font-size: 12px">{{ cert.date }}</td>
-              <td>
-                <a
-                  v-if="cert.url"
-                  :href="cert.url"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-link-btn"
-                >
-                  Verify Credly &rarr;
-                </a>
-                <span v-else-if="cert.credId" class="cert-row-id">{{ cert.credId }}</span>
-                <span v-else class="cert-row-id">&mdash;</span>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-        <div v-if="filtered.length === 0" class="vault-empty">
-          Tidak ada sertifikat yang cocok dengan pencarianmu.
-        </div>
+      <ul class="cert-grid">
+        <li v-for="cert in filtered" :key="cert.id" class="cert-item">
+          <a
+            v-if="cert.image"
+            :href="cert.image"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cert-pic"
+          >
+            <img :src="cert.image" :alt="`Sertifikat ${cert.name}`" loading="lazy" />
+          </a>
+          <div v-else class="cert-pic is-text" aria-hidden="true">{{ cert.issuer }}</div>
+          <div class="cert-info">
+            <span class="cert-row-cat">{{ cert.catLabel }}</span>
+            <h3>{{ cert.name }}</h3>
+            <p>{{ cert.issuer }}, {{ cert.date }}</p>
+            <a
+              v-if="cert.url"
+              :href="cert.url"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link-btn"
+            >
+              Verify Credly &rarr;
+            </a>
+            <span v-else-if="cert.credId" class="cert-row-id">{{ cert.credId }}</span>
+          </div>
+        </li>
+      </ul>
+      <div v-if="filtered.length === 0" class="vault-empty">
+        Tidak ada sertifikat yang cocok dengan pencarianmu.
       </div>
 
       <div class="vault-status" aria-live="polite">

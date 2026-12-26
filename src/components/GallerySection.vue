@@ -1,42 +1,18 @@
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from 'vue';
-import { ImagePlus, Info } from 'lucide-vue-next';
 import { PROJECTS } from '../data/profile.js';
 
-const emit = defineEmits(['notify']);
-
-const projects = ref(PROJECTS.map((item) => ({ ...item })));
-const editPhotos = ref(false);
+const projects = PROJECTS;
 const activeIndex = ref(null);
-const fileInput = ref(null);
-let swapTarget = -1;
 
 const openModal = (index) => {
-  activeIndex.value = (index + projects.value.length) % projects.value.length;
+  activeIndex.value = (index + projects.length) % projects.length;
   document.body.style.overflow = 'hidden';
 };
 
 const closeModal = () => {
   activeIndex.value = null;
   document.body.style.overflow = '';
-};
-
-const triggerSwap = (index) => {
-  swapTarget = index;
-  fileInput.value?.click();
-};
-
-const onFileChange = (event) => {
-  const file = event.target.files?.[0];
-  if (!file || swapTarget < 0) return;
-  const reader = new FileReader();
-  reader.onload = () => {
-    projects.value[swapTarget].image = String(reader.result);
-    projects.value[swapTarget].alt = `Foto lokal: ${file.name}`;
-    emit('notify', `Foto "${projects.value[swapTarget].title}" diperbarui (preview lokal).`);
-  };
-  reader.readAsDataURL(file);
-  event.target.value = '';
 };
 
 const onKeydown = (event) => {
@@ -53,33 +29,11 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
 <template>
   <section class="section" id="gallery">
     <div class="container">
-      <div class="section-head section-head-row">
+      <div class="section-head">
         <div>
-          <span class="section-index">01 / Proyek, Riset &amp; Dokumentasi</span>
-          <h2 class="section-title">Galeri Visual &amp; Rekam Jejak Utama</h2>
-          <p class="section-desc">
-            Klik kartu mana saja untuk membaca studi kasus singkat, peran, dan teknologi yang
-            digunakan. Navigasi modal mendukung panah kiri/kanan dan
-            <span class="mono">Esc</span>.
-          </p>
+          <h2 class="section-title">Kegiatan</h2>
+          <p class="section-desc">Klik salah satu untuk melihat ceritanya.</p>
         </div>
-        <button
-          type="button"
-          class="toolbar-toggle"
-          :aria-pressed="editPhotos"
-          @click="editPhotos = !editPhotos"
-        >
-          <ImagePlus :size="16" aria-hidden="true" />
-          <span>Mode Ganti Foto Lokal</span>
-        </button>
-      </div>
-
-      <div v-if="editPhotos" class="local-hint" role="status">
-        <Info :size="16" aria-hidden="true" />
-        <span>
-          Mode uji coba aktif: klik <strong>Ganti Foto</strong> pada kartu untuk mempratinjau foto
-          dari komputer lokalmu (tidak diunggah ke server).
-        </span>
       </div>
 
       <div class="gallery-grid">
@@ -92,14 +46,6 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
               @click="openModal(index)"
             >
               <img :src="item.image" :alt="item.alt" :loading="index < 3 ? 'eager' : 'lazy'" />
-            </button>
-            <button
-              v-if="editPhotos"
-              type="button"
-              class="project-swap-btn"
-              @click="triggerSwap(index)"
-            >
-              Ganti Foto
             </button>
           </div>
           <div class="project-body">
@@ -114,14 +60,12 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
                 <span v-for="tag in item.tags.slice(0, 2)" :key="tag" class="tag">{{ tag }}</span>
               </div>
               <button type="button" class="text-link-btn" @click="openModal(index)">
-                Detail &rarr;
+                Selengkapnya
               </button>
             </div>
           </div>
         </article>
       </div>
-
-      <input ref="fileInput" type="file" accept="image/*" hidden @change="onFileChange" />
     </div>
 
     <div
@@ -135,7 +79,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown));
       <div class="modal-panel">
         <div class="modal-header">
           <span class="modal-header-title">
-            Proyek {{ activeIndex + 1 }} / {{ projects.length }}
+            Kegiatan {{ activeIndex + 1 }} / {{ projects.length }}
           </span>
           <button type="button" class="btn btn-ghost" @click="closeModal">Tutup (Esc)</button>
         </div>

@@ -1,0 +1,258 @@
+{
+  "name": "AHMAD BAGAS MAHARDIKA",
+  "contact": "Ponorogo / Surakarta, Indonesia | +62-812-1612-2626 | ahmadbagasmahardika50@gmail.com | github.com/ahmadbagasmahardika50 | linkedin.com/in/ahmad-bagas-mahardika-010b19357",
+  "sections": [
+    {
+      "h": "SUMMARY",
+      "items": [
+        {
+          "title": "Informatics Engineering student at Sebelas Maret University (UNS) with an interest in cloud computing, Linux administration, IoT and web development. Holds training certificates from AWS Academy, Red Hat, Oracle Academy and Cisco Networking Academy. Combines technical learning with hands-on experience in data verification, event logistics, customer service and a small pastry business. Looking for an internship to apply and grow these skills.",
+          "date": "",
+          "sub": "",
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "h": "EDUCATION",
+      "items": [
+        {
+          "title": "Sebelas Maret University",
+          "date": "2025 - Present",
+          "sub": "Associate Degree in Informatics Engineering",
+          "bullets": []
+        },
+        {
+          "title": "SMA Negeri 1 Ponorogo",
+          "date": "2022 - 2025",
+          "sub": "Science and Technology",
+          "bullets": []
+        },
+        {
+          "title": "MTs Negeri 1 Ponorogo",
+          "date": "2019 - 2022",
+          "sub": "",
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "h": "PROJECT EXPERIENCES",
+      "items": [
+        {
+          "title": "KidoCode AI | Next.js, TypeScript, Tailwind CSS, Gemini API",
+          "date": "2026",
+          "sub": "",
+          "bullets": [
+            "Built a coding-logic learning platform for elementary students with a 10-question quiz, 6 block-based robot missions, progress badges and an AI assistant.",
+            "Created for the M-ONE Telkomsel Coding Competition 2026 (General Category)."
+          ]
+        },
+        {
+          "title": "SKD SV Event Portal (Team Project) | Vue 3, Laravel, SQLite",
+          "date": "2026",
+          "sub": "",
+          "bullets": [
+            "Worked in a team on a full-stack portal covering accounts, sessions, ticket registration, attendance and an admin panel."
+          ]
+        },
+        {
+          "title": "Energy-Saving Smart Classroom (Simulation) | ESP32, C++, MQTT, Node-RED",
+          "date": "2026",
+          "sub": "",
+          "bullets": [
+            "Prototyped monitoring and automation with PIR, LDR and DHT22 sensors, adaptive PWM lighting and a Node-RED dashboard."
+          ]
+        },
+        {
+          "title": "ID Card (KTP) to Excel Web App | HTML, Client-side OCR",
+          "date": "2026",
+          "sub": "",
+          "bullets": [
+            "Built a browser-based OCR tool that exports ID card data to Excel without uploading it to a server."
+          ]
+        },
+        {
+          "title": "KARYA, Job Portal for People with Disabilities (Team Project)",
+          "date": "Mar - Jul 2026",
+          "sub": "",
+          "bullets": [
+            "Designed the concept and interface of a job vacancy website for people with disabilities.",
+            "Developed the design from user accessibility needs.",
+            "Collaborated with a team on data flow design and functional testing."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "WORK EXPERIENCES",
+      "items": [
+        {
+          "title": "MAP System Operator | TRIMO SH (3 Kg LPG Retailer), Ponorogo",
+          "date": "Jul 2026 - Present",
+          "sub": "",
+          "bullets": [
+            "Enter and verify customer identity data in Pertamina Merchant Apps for subsidized LPG distribution.",
+            "Maintain daily transaction records and check stock allocation.",
+            "Handle personal data with attention to confidentiality and Indonesia’s data protection law (UU PDP)."
+          ]
+        },
+        {
+          "title": "Barista | Looper Cafe, RSUD Dr. Harjono",
+          "date": "Dec 2025 - Feb 2026",
+          "sub": "",
+          "bullets": [
+            "Prepared espresso drinks, calibrated the grinder and managed ingredient stock.",
+            "Served customers and kept the work area clean."
+          ]
+        },
+        {
+          "title": "Cashier | Harjono Mart, RSUD Dr. Harjono",
+          "date": "Dec 2025 - Feb 2026",
+          "sub": "",
+          "bullets": [
+            "Processed payments with a POS system and reconciled cash accurately.",
+            "Monitored product availability and restocked inventory."
+          ]
+        },
+        {
+          "title": "Founder and Pastry Chef | Pastry BagasAice, Ponorogo",
+          "date": "Jan 2024 - Feb 2025",
+          "sub": "",
+          "bullets": [
+            "Handled production, quality control, marketing and ingredient budgeting for custom cakes and pastry."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "ORGANIZATIONAL EXPERIENCES",
+      "items": [
+        {
+          "title": "Equipment Coordinator | PKKMB D4 IT and AI, UNS",
+          "date": "Aug 2026",
+          "sub": "",
+          "bullets": [
+            "Coordinated equipment and operational readiness for new student orientation."
+          ]
+        },
+        {
+          "title": "Logistics and Infrastructure Committee | Smart IT Festival, UNS",
+          "date": "Sep 2026",
+          "sub": "",
+          "bullets": [
+            "Managed technical equipment, stage setup and venue readiness at Surakarta City Hall."
+          ]
+        },
+        {
+          "title": "Staff, Human Resources Division | Jejak Juang Magangers, E-Mailkomp",
+          "date": "Oct 2025 - Nov 2025",
+          "sub": "",
+          "bullets": ["Supported member coordination and program operations."]
+        },
+        {
+          "title": "Head of Event Division | First Gathering, UNS",
+          "date": "2025",
+          "sub": "",
+          "bullets": ["Led the committee in designing, scheduling and running the main agenda."]
+        },
+        {
+          "title": "Head of Logistics Division | PRODIS TIME, PKKMB UNS",
+          "date": "2025",
+          "sub": "",
+          "bullets": ["Supervised equipment procurement, venue setup and material distribution."]
+        },
+        {
+          "title": "Event Coordinator | Blood Donation Drive with PMI, UNS",
+          "date": "2025",
+          "sub": "",
+          "bullets": [
+            "Prepared the rundown and donor registration flow with the Indonesian Red Cross."
+          ]
+        },
+        {
+          "title": "Secretary of Logistics | VLCS Creation, UNS",
+          "date": "2025",
+          "sub": "",
+          "bullets": ["Managed asset tracking, venue setup and event operations."]
+        },
+        {
+          "title": "Secretary of Logistics | SMA Negeri 1 Ponorogo",
+          "date": "2023 - 2024",
+          "sub": "",
+          "bullets": [
+            "Coordinated logistics for Bantara Scout Council (Apr 2024), Ramadan Cottage (Feb 2024) and the Youth Scientific Club (KIR)."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "SKILLS",
+      "items": [
+        {
+          "title": "Technical: Cloud (AWS), Red Hat Linux, IoT, TypeScript, Vue.js, Next.js, Tailwind CSS, HTML, CSS, PHP, MySQL, Python, C++, Database Design.",
+          "date": "",
+          "sub": "",
+          "bullets": []
+        },
+        {
+          "title": "Data and Digital Systems: Data entry and identity verification, stock monitoring, data privacy (UU PDP), problem solving.",
+          "date": "",
+          "sub": "",
+          "bullets": []
+        },
+        {
+          "title": "Culinary: Cooking, baking and pastry, barista techniques, beverage creation, kitchen management.",
+          "date": "",
+          "sub": "",
+          "bullets": []
+        },
+        {
+          "title": "Operations and Interpersonal: Logistics management, teamwork, customer service, cashier and stock handling.",
+          "date": "",
+          "sub": "",
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "h": "CERTIFICATIONS AND SEMINARS",
+      "items": [
+        {
+          "title": "Cloud & IT Infrastructure",
+          "date": "",
+          "sub": "",
+          "bullets": [
+            "AWS Academy Graduate - Cloud Foundations | Amazon Web Services (AWS) (Jun 2026)",
+            "Red Hat System Administration I (RH124) | Red Hat (Nov 2025)",
+            "Database Design | Oracle Academy (Jul 2026)",
+            "Introduction to IoT; Industrial IoT in Energy and Manufacturing | Cisco Networking Academy (Sep - Nov 2026)",
+            "Python Essentials 1; IT Essentials; Hardware and Operating Systems Basics | Cisco Networking Academy (Oct - Dec 2025)"
+          ]
+        },
+        {
+          "title": "Seminars & Workshops",
+          "date": "",
+          "sub": "",
+          "bullets": [
+            "Participant, National Seminar with NVIDIA (Oct 2025)",
+            "Participant, \"The Great Tech Reset\" Webinar (Sep 2026)",
+            "Vocazens Leadership Caderization School (VLCS), BEM SV UNS (Oct 2025)",
+            "Research Participant, Multi-User VR Classroom Comfort Study (Aug 2026)"
+          ]
+        },
+        {
+          "title": "Language, Competitions & Culture",
+          "date": "",
+          "sub": "",
+          "bullets": [
+            "National TOEIC and TOEFL Olympic, Olympus Champion Bali (Feb 2025)",
+            "Dashboard Analytics Competition and M-ONE Telkomsel Coding Competition (Dec 2026)",
+            "East Java High School Scouting Training, District Representative (Aug 2024)",
+            "National Reog Ponorogo Festival XXVII, Warok Dancer (Jul 2022)"
+          ]
+        }
+      ]
+    }
+  ]
+}
