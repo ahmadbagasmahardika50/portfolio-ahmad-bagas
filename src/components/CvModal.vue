@@ -41,6 +41,9 @@ onBeforeUnmount(() => {
         <div class="cv-pro">
           <h2>{{ cv.name }}</h2>
           <p class="cv-pro-contact">{{ cv.contact }}</p>
+          <p v-for="[label, url] in cv.links" :key="url" class="cv-pro-contact">
+            {{ label }}: <a :href="'https://' + url" target="_blank" rel="noopener">{{ url }}</a>
+          </p>
           <section v-for="section in cv.sections" :key="section.h">
             <h3>{{ section.h }}</h3>
             <div v-for="item in section.items" :key="item.title + item.date">
